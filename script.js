@@ -6,3 +6,5 @@ console.log(loginpage);
 
 const footer="Footer added sussefully";
 console.log(footer)
+const payment="Payment added susscccfully"
+console.log(payment);
