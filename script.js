@@ -3,3 +3,6 @@ console.log(button);
 
 const loginpage="Login Page Added"
 console.log(loginpage);
+
+const footer="Footer added sussefully";
+console.log(footer)
