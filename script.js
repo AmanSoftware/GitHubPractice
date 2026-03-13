@@ -8,3 +8,6 @@ const footer="Footer added sussefully";
 console.log(footer)
 const payment="Payment added susscccfully"
 console.log(payment);
+
+const upi="Upi added sussessfully";
+console.log(upi);
